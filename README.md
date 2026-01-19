@@ -43,16 +43,16 @@ A clean, modern, and distraction-free note-taking application.
 ## Screenshots
 
 ### Landing Page
-![Landing Page](images/landing_page.png)
+![Landing Page](landing_page.png)
 
 ### Dashboard
-![Dashboard](images/dahsboard.png)
+![Dashboard](dahsboard.png)
 
 ### Edit Profile
-![Edit Profile](images/edit-profile.png)
+![Edit Profile](edit-profile.png)
 
 ### Sign In
-![Sign in](images/signin.png)
+![Sign in](signin.png)
 
 ### Sign Up
-![Sign up](images/signup.png)
+![Sign up](signup.png)
